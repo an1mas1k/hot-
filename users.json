@@ -16,29 +16,30 @@
     "privacyVersion": "2026-10-03",
     "createdAt": "2026-10-04T09:22:52.447Z",
     "lastSeen": "2026-10-04T09:38:42.522Z",
-    "system": true
+    "system": true,
+    "verified": true,
+    "verifiedAt": "2026-10-22T20:33:01.477Z",
+    "verifiedBy": "Dev"
   },
   {
     "username": "Dev",
     "email": "dsajdhas@gmail.com",
     "salt": "6358767fc19d7578886b437eb13c9743",
     "passwordHash": "b38fe091b62f4d81d501caca24655013c77f72d5b7bfdf98222966059310478b2e8a5f4ff4df36d4fb7d8607dcf44b76a15831bbdc3e3b4029bdda6a69610f2b",
-    "avatar": "/uploads/f57a94d407805e68f19122165d0cfaef.jpg",
+    "avatar": "/uploads/4aac737f7d67595c15c8748c498f4fa9.jpg",
     "handle": "Dev",
     "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
+    "wallpaper": "preset:sunset",
+    "birthday": "2026-03-30",
     "friends": [
-      "Dev_owner",
-      "Gggg",
-      "An1mas1k"
+      "Gggg"
     ],
     "incomingRequests": [],
     "blocked": [],
     "privacyAcceptedAt": "2026-10-04T16:59:44.448Z",
     "privacyVersion": "2026-10-03",
     "createdAt": "2026-10-04T16:59:44.448Z",
-    "lastSeen": "2026-10-11T17:41:52.420Z",
+    "lastSeen": "2026-12-08T19:41:15.141Z",
     "adminRole": "founder",
     "lastIP": "127.0.0.1",
     "devices": [
@@ -46,7 +47,23 @@
     ],
     "accountDeviceIds": [
       "ea5bdbb3e7cdc0217a0291d18a0aa7b5"
-    ]
+    ],
+    "banner": "/uploads/3de84f8b4c49cb4c656ecf3f99496663.jpg",
+    "privacySettings": {
+      "profilePhoto": "everyone",
+      "lastSeen": "everyone",
+      "birthday": "everyone",
+      "calls": "nobody",
+      "groups": "everyone",
+      "messages": "everyone"
+    },
+    "verified": true,
+    "verifiedAt": "2026-10-22T19:37:14.291Z",
+    "verifiedBy": "Dev",
+    "hotCoins": 3992000,
+    "premiumUntil": 1824391243653,
+    "premiumPlan": "year",
+    "premiumUpdatedAt": "2026-10-24T15:20:43.653Z"
   },
   {
     "username": "An1mas1k",
@@ -56,19 +73,15 @@
     "avatar": "",
     "handle": "",
     "theme": "dark",
-    "wallpaper": "",
+    "wallpaper": "preset:aurora",
     "birthday": "",
-    "friends": [
-      "Dev"
-    ],
-    "incomingRequests": [
-      "Dev"
-    ],
+    "friends": [],
+    "incomingRequests": [],
     "blocked": [],
     "privacyAcceptedAt": "2026-10-04T17:54:35.155Z",
     "privacyVersion": "2026-10-03",
     "createdAt": "2026-10-04T17:54:35.155Z",
-    "lastSeen": "2026-10-10T18:57:17.297Z",
+    "lastSeen": "2026-12-08T18:06:41.417Z",
     "adminRole": "admin",
     "muted": false,
     "banned": false,
@@ -77,147 +90,209 @@
     "lastIP": "",
     "devices": [
       "Windows|127.0.0.1"
-    ]
+    ],
+    "privacySettings": {
+      "profilePhoto": "everyone",
+      "lastSeen": "everyone",
+      "birthday": "everyone",
+      "calls": "everyone",
+      "groups": "everyone",
+      "messages": "everyone"
+    },
+    "verified": true,
+    "verifiedAt": "2026-10-22T19:44:41.233Z",
+    "verifiedBy": "Dev",
+    "accountDeviceIds": [
+      "ea5bdbb3e7cdc0217a0291d18a0aa7b5"
+    ],
+    "hotCoins": 196800,
+    "hotCoinHistory": [
+      {
+        "id": "mvl1o8b4biibep",
+        "type": "grant",
+        "amount": 100000,
+        "by": "Dev",
+        "reason": "Награда от Основателя",
+        "createdAt": "2026-10-23T14:07:42.352Z"
+      },
+      {
+        "id": "mvl50quauy9tjn",
+        "type": "grant",
+        "amount": 100000,
+        "by": "Dev",
+        "reason": "[цензура]",
+        "createdAt": "2026-10-23T15:41:25.090Z"
+      },
+      {
+        "id": "mvl6qqc1gdkovf",
+        "amount": -100,
+        "reason": "Покупка HOT Premium на 7 дней",
+        "createdAt": "2026-10-23T16:29:37.127Z"
+      },
+      {
+        "id": "mvl6qti0ml5fsf",
+        "amount": -100,
+        "reason": "Покупка HOT Premium на 7 дней",
+        "createdAt": "2026-10-23T16:29:41.208Z"
+      },
+      {
+        "id": "mvl6r3qkj4hcfs",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:29:54.476Z"
+      },
+      {
+        "id": "mvl6r9yx9p7vtj",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:02.553Z"
+      },
+      {
+        "id": "mvl6ra6wzfmslz",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:02.840Z"
+      },
+      {
+        "id": "mvl6rahzx3poyz",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:03.239Z"
+      },
+      {
+        "id": "mvl6ranql4kd1y",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:03.446Z"
+      },
+      {
+        "id": "mvl6ratj3vow0c",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:03.655Z"
+      },
+      {
+        "id": "mvl6rb0bawzy0b",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:03.899Z"
+      },
+      {
+        "id": "mvl6rb681uhpio",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:04.112Z"
+      },
+      {
+        "id": "mvl6rbcz1uf48w",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:04.355Z"
+      },
+      {
+        "id": "mvl6rbh5bjfd3v",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:04.505Z"
+      },
+      {
+        "id": "mvl6rci6d0b7fx",
+        "amount": -100,
+        "reason": "Покупка HOT Premium на 7 дней",
+        "createdAt": "2026-10-23T16:30:05.838Z"
+      },
+      {
+        "id": "mvl6rfqsiqlbei",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:10.036Z"
+      },
+      {
+        "id": "mvl6rfwwzj9zjp",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:10.256Z"
+      },
+      {
+        "id": "mvl6rg29qt6o2n",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:10.449Z"
+      },
+      {
+        "id": "mvl6rg7dsvp18f",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:10.633Z"
+      },
+      {
+        "id": "mvl6rgdck2gss4",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:10.848Z"
+      },
+      {
+        "id": "mvl6rgjpw1u7r3",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:11.077Z"
+      },
+      {
+        "id": "mvl6rgo87rxmw3",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:11.240Z"
+      },
+      {
+        "id": "mvl6rh07uks4cg",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:11.671Z"
+      },
+      {
+        "id": "mvl6rieeytxusx",
+        "amount": -100,
+        "reason": "Подарок Корона пользователю Dev",
+        "createdAt": "2026-10-23T16:30:13.478Z"
+      }
+    ],
+    "hotPremiumUntil": "2026-11-13T16:29:37.067Z",
+    "premiumUntil": 1795452719481,
+    "premiumPlan": "month",
+    "premiumUpdatedAt": "2026-10-24T16:51:59.481Z"
   },
   {
-    "username": "Dev_owner",
-    "email": "123321213@gmail.com",
-    "salt": "a17003db1bb78fda63955821d079bdcb",
-    "passwordHash": "7d4ad278a3d47552c0ae826cbcee14532e432046f07923f69c8642140493194feb540b572eff2166adf6542d768392824e0e5389c87d1e4a45f2a0d2af1014de",
+    "username": "jjj",
+    "email": "rarara!!@gmail.com",
+    "salt": "a83925405560f409887e6b217af6db88",
+    "passwordHash": "b461937c48ca91799a73b03ef544fb7e64ae2c8281111b77f89c1f1b66a9d3862066a2ee155991b96daccf3b280c1e487477f0a7ea7859cd87a90c7f91aaf149",
     "avatar": "",
-    "handle": "",
+    "handle": "111111",
     "theme": "dark",
     "wallpaper": "",
     "birthday": "",
-    "friends": [
-      "Dev"
-    ],
+    "friends": [],
     "incomingRequests": [],
     "blocked": [],
-    "privacyAcceptedAt": "2026-10-04T17:55:47.398Z",
-    "privacyVersion": "2026-10-03",
-    "createdAt": "2026-10-04T17:55:47.398Z",
-    "lastSeen": "2026-10-05T13:41:47.034Z",
+    "privacyAcceptedAt": "2026-10-23T17:50:36.190Z",
+    "privacyVersion": "2026-10-04",
+    "devices": [
+      "Windows|127.0.0.1"
+    ],
+    "accountDeviceIds": [
+      "ea5bdbb3e7cdc0217a0291d18a0aa7b5"
+    ],
+    "createdAt": "2026-10-23T17:50:36.263Z",
+    "lastSeen": "2026-10-23T18:09:36.218Z",
     "adminRole": null,
-    "muted": false,
-    "banned": false,
-    "bannedIP": false,
-    "bannedIPs": [],
-    "lastIP": "127.0.0.1",
-    "devices": [
-      "Windows|127.0.0.1"
-    ]
-  },
-  {
-    "username": "assad",
-    "email": "asd@gmail.com",
-    "salt": "31020ccb204133ce9fc8748596d33b1c",
-    "passwordHash": "7075ec5c06fd70a8d19f83ab5e3cdef54cf3d5daad2748521ab9ae171a8ed071be20bd9e15a59d86a4e88d0591a27da7e6b9a415ffd877cf4b84bdcb2dd33ef1",
-    "avatar": "",
-    "handle": "",
-    "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
-    "friends": [],
-    "incomingRequests": [],
-    "blocked": [],
-    "privacyAcceptedAt": "2026-10-05T13:41:35.307Z",
-    "privacyVersion": "2026-10-04",
-    "devices": [
-      "Windows|127.0.0.1"
-    ],
-    "createdAt": "2026-10-05T13:41:35.308Z",
-    "lastSeen": "2026-10-05T13:41:35.337Z",
-    "adminRole": null
-  },
-  {
-    "username": "Gggg",
-    "email": "hzhzjz@gmail.com",
-    "salt": "ac6f6d9c47a5bfc2e1dab1e885cc3d6e",
-    "passwordHash": "4c1c41fcff1175680e175711f019aca533cd21f3eaeb06f818a0e11ed52006e8cd8eecc295dab85f8e7394cd50f2f02017cff25420652dde32cda9d4bd8034e1",
-    "avatar": "",
-    "handle": "",
-    "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
-    "friends": [
-      "Dev"
-    ],
-    "incomingRequests": [],
-    "blocked": [],
-    "privacyAcceptedAt": "2026-10-05T16:09:09.016Z",
-    "privacyVersion": "2026-10-04",
-    "devices": [
-      "Android|192.168.0.50"
-    ],
-    "createdAt": "2026-10-05T16:09:09.025Z",
-    "lastSeen": "2026-10-05T16:29:19.254Z",
-    "adminRole": null
-  },
-  {
-    "username": "Dev1",
-    "email": "hotsocialcom@gmail.com",
-    "salt": "22e1347b423d6118578b0c454e3d80b8",
-    "passwordHash": "a27004bf13900d0fa1e750a261ecf8ae101606ee2b7b00b1c44234535469247c4171267ead92810a2af596f89a1eb6b428b2631a72529ae2c61ecdb1c47a3c64",
-    "avatar": "",
-    "handle": "",
-    "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
-    "friends": [],
-    "incomingRequests": [],
-    "blocked": [],
-    "privacyAcceptedAt": "2026-10-10T13:19:19.004Z",
-    "privacyVersion": "2026-10-04",
-    "devices": [
-      "Windows|127.0.0.1"
-    ],
-    "createdAt": "2026-10-10T13:19:19.216Z",
-    "lastSeen": "2026-10-10T13:20:10.106Z",
-    "adminRole": null
-  },
-  {
-    "username": "asdasd",
-    "email": "sasa@gmail.com",
-    "salt": "c9014e9439969457822584c5e2f36488",
-    "passwordHash": "2daed0a0c801d95c907f687cf02a003f6f3869deaf90a4e943d839adf23b1af822850f75251f526094c1143f81d948d9c3e1d66c81926ebd83ed84725706b6f3",
-    "avatar": "",
-    "handle": "",
-    "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
-    "friends": [],
-    "incomingRequests": [],
-    "blocked": [],
-    "privacyAcceptedAt": "2026-10-10T18:57:44.981Z",
-    "privacyVersion": "2026-10-04",
-    "devices": [
-      "Windows|127.0.0.1"
-    ],
-    "createdAt": "2026-10-10T18:57:45.010Z",
-    "lastSeen": "2026-10-10T19:10:09.558Z",
-    "adminRole": null
-  },
-  {
-    "username": "asddsa",
-    "email": "dasasd@gmail.com",
-    "salt": "1d2d5610ecb19bf9726fb6c8fcf4f8ee",
-    "passwordHash": "76442106646c924742da90073e700e877c2250377c3b2f198cb842a4955b261f636cf72936482d42e4821f00379d4ae7e826922cc68761880bbe020d46336de8",
-    "avatar": "",
-    "handle": "",
-    "theme": "dark",
-    "wallpaper": "",
-    "birthday": "",
-    "friends": [],
-    "incomingRequests": [],
-    "blocked": [],
-    "privacyAcceptedAt": "2026-10-10T18:58:01.692Z",
-    "privacyVersion": "2026-10-04",
-    "devices": [
-      "Windows|127.0.0.1"
-    ],
-    "createdAt": "2026-10-10T18:58:01.692Z",
-    "lastSeen": "2026-10-10T18:58:01.719Z",
-    "adminRole": null
+    "privacySettings": {
+      "profilePhoto": "everyone",
+      "lastSeen": "everyone",
+      "birthday": "everyone",
+      "calls": "everyone",
+      "groups": "everyone",
+      "messages": "everyone"
+    },
+    "muted": false
   }
 ]

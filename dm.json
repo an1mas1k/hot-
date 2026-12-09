@@ -2901,7 +2901,7 @@
     "id": "muve5yrn2wqe63",
     "from": "Dev",
     "to": "An1mas1k",
-    "text": "пиздец",
+    "text": "[цензура]",
     "image": "",
     "video": "",
     "file": null,
@@ -3253,5 +3253,690 @@
     "delivered": true,
     "read": true,
     "createdAt": "2026-10-09T18:41:18.338Z"
+  },
+  {
+    "id": "mv7xxahfwo9tj3",
+    "from": "An1mas1k",
+    "to": "hhh",
+    "text": "ffff",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-14T10:01:46.336Z"
+  },
+  {
+    "id": "mv7xxertt2a8ax",
+    "from": "An1mas1k",
+    "to": "hhh",
+    "text": "",
+    "image": "/uploads/980677cd9949fa458df1e080ee66722d.png",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-14T10:01:51.881Z"
+  },
+  {
+    "id": "mv9pxnqxcx55x3",
+    "from": "hhh",
+    "to": "An1mas1k",
+    "text": "https:\\\\asdasd",
+    "image": "",
+    "file": null,
+    "forwardedFrom": "HOT news",
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-15T15:53:38.937Z"
+  },
+  {
+    "id": "mvbbbqnpyhm1tn",
+    "from": "Dev",
+    "to": "An1mas1k",
+    "text": "",
+    "image": "/uploads/4c3c07adb90df480da3311cd8b7aba02.png",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-16T18:40:14.020Z"
+  },
+  {
+    "id": "mvbbdpu5xrr8w7",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "dasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:46.253Z"
+  },
+  {
+    "id": "mvbbdqbi4nbv0o",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:46.878Z"
+  },
+  {
+    "id": "mvbbdquyw67iff",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "dasdas",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:47.578Z"
+  },
+  {
+    "id": "mvbbdrc4wf38zv",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:48.196Z"
+  },
+  {
+    "id": "mvbbdru60q3wyw",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:48.846Z"
+  },
+  {
+    "id": "mvbbdsjjlpj5vs",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "sdasdas",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:49.759Z"
+  },
+  {
+    "id": "mvbbdt99ujxk99",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "dasdasdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:50.685Z"
+  },
+  {
+    "id": "mvbbdtqsrf0ous",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:51.317Z"
+  },
+  {
+    "id": "mvbbdu93ohokis",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:51.975Z"
+  },
+  {
+    "id": "mvbbdurwczqwyh",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "sdasdas",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:52.653Z"
+  },
+  {
+    "id": "mvbbdvadgxpjqk",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "dasdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:53.317Z"
+  },
+  {
+    "id": "mvbbdvru8j6puc",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "dasdas",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:53.946Z"
+  },
+  {
+    "id": "mvbbdwgs8crcq8",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asdasd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:41:54.844Z"
+  },
+  {
+    "id": "mvbbe1lp0n0z28",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "asd",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": {
+      "id": "muvg68luwm8gmu",
+      "from": "Dev",
+      "text": "привет"
+    },
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-16T18:42:01.501Z"
+  },
+  {
+    "id": "mvh3dttif9klaa",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "ghdbtn",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-20T19:44:31.559Z"
+  },
+  {
+    "id": "mvh3dvgainp2qq",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "привет",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-20T19:44:33.658Z"
+  },
+  {
+    "id": "mvh3dyws3hzljs",
+    "from": "Dev",
+    "to": "Gggg",
+    "text": "я тебе позвоню окей?",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": false,
+    "read": false,
+    "createdAt": "2026-10-20T19:44:38.140Z"
+  },
+  {
+    "id": "mvh3gf2iavnv2g",
+    "from": "Dev",
+    "to": "Gggg",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-20T19:46:32.394Z"
+  },
+  {
+    "id": "mvh3gmclyn5fq2",
+    "from": "Dev",
+    "to": "Gggg",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-20T19:46:41.829Z"
+  },
+  {
+    "id": "mvjwuwpivxms0p",
+    "from": "Dev",
+    "to": "Gggg",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-22T19:05:09.654Z"
+  },
+  {
+    "id": "mvl516ptt1167f",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "привет",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T15:41:45.665Z"
+  },
+  {
+    "id": "mvl5186dgzx95d",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "как дела",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T15:41:47.557Z"
+  },
+  {
+    "id": "mvl52qmeoumxir",
+    "from": "Dev",
+    "to": "An1mas1k",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T15:42:58.118Z"
+  },
+  {
+    "id": "mvl6r3qk1o4uxo",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:29:54.476Z"
+  },
+  {
+    "id": "mvl6r9yxc8y964",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:02.553Z"
+  },
+  {
+    "id": "mvl6ra6w3zmavc",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:02.840Z"
+  },
+  {
+    "id": "mvl6rahzxbbob3",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:03.239Z"
+  },
+  {
+    "id": "mvl6ranql2h59t",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:03.446Z"
+  },
+  {
+    "id": "mvl6ratjky0uzy",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:03.655Z"
+  },
+  {
+    "id": "mvl6rb0bviam2q",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:03.899Z"
+  },
+  {
+    "id": "mvl6rb68smlphp",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:04.112Z"
+  },
+  {
+    "id": "mvl6rbcz1ff5q1",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:04.355Z"
+  },
+  {
+    "id": "mvl6rbh5furzr4",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:04.505Z"
+  },
+  {
+    "id": "mvl6rfqsjtu8b0",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:10.036Z"
+  },
+  {
+    "id": "mvl6rfwwfk4hrv",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:10.256Z"
+  },
+  {
+    "id": "mvl6rg293uatil",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:10.449Z"
+  },
+  {
+    "id": "mvl6rg7dw4g593",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:10.633Z"
+  },
+  {
+    "id": "mvl6rgdcohsial",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:10.848Z"
+  },
+  {
+    "id": "mvl6rgjpb99it5",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:11.077Z"
+  },
+  {
+    "id": "mvl6rgo8ewodaa",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:11.240Z"
+  },
+  {
+    "id": "mvl6rh079ooxhj",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:11.671Z"
+  },
+  {
+    "id": "mvl6rieesecq3k",
+    "from": "An1mas1k",
+    "to": "Dev",
+    "text": "🎁 Подарок: 👑 Корона",
+    "type": "gift",
+    "gift": {
+      "id": "crown",
+      "name": "Корона",
+      "emoji": "👑",
+      "price": 100
+    },
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T16:30:13.478Z"
+  },
+  {
+    "id": "mvl9o2sywoch2e",
+    "from": "An1mas1k",
+    "to": "jjj",
+    "text": "gh",
+    "image": "",
+    "video": "",
+    "file": null,
+    "replyTo": null,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-23T17:51:32.146Z"
+  },
+  {
+    "id": "mvtnudlklu3j87",
+    "from": "Dev",
+    "to": "An1mas1k",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-10-29T14:50:30.138Z"
+  },
+  {
+    "id": "mwqvydvwpf0mpu",
+    "from": "Dev",
+    "to": "An1mas1k",
+    "type": "call",
+    "callType": "cancelled",
+    "duration": 0,
+    "delivered": true,
+    "read": true,
+    "createdAt": "2026-11-21T20:53:57.836Z"
   }
 ]

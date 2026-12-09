@@ -1,1 +1,110 @@
-[]
+[
+  {
+    "id": "mvjzvzislvzx4q",
+    "name": "Тест",
+    "description": "",
+    "avatar": "",
+    "allowInvites": true,
+    "allowMembersWrite": true,
+    "owner": "An1mas1k",
+    "admins": [],
+    "members": [
+      "An1mas1k",
+      "Dev"
+    ],
+    "messages": [
+      {
+        "id": "mvjzvzisu9vtsx",
+        "from": "HOT",
+        "text": "Вас An1mas1k добавил в чат",
+        "type": "system",
+        "systemEvent": "member_added",
+        "addedBy": "An1mas1k",
+        "addedMembers": [
+          "Dev"
+        ],
+        "read": [
+          "An1mas1k",
+          "Dev"
+        ],
+        "createdAt": "2026-10-22T20:29:58.804Z"
+      },
+      {
+        "id": "mvjzw4qgwlbw0u",
+        "from": "An1mas1k",
+        "text": "Привет",
+        "file": null,
+        "replyTo": null,
+        "read": [
+          "Dev"
+        ],
+        "createdAt": "2026-10-22T20:30:05.560Z"
+      },
+      {
+        "id": "mvjzwgyp348owa",
+        "from": "Dev",
+        "text": "Привет как дела?",
+        "file": null,
+        "replyTo": null,
+        "read": [
+          "An1mas1k"
+        ],
+        "createdAt": "2026-10-22T20:30:21.409Z"
+      }
+    ],
+    "pinnedMessageId": null,
+    "createdAt": "2026-10-22T20:29:58.804Z"
+  },
+  {
+    "id": "mwqwkrmoh1megn",
+    "name": "фывфывфыв",
+    "description": "",
+    "avatar": "",
+    "allowInvites": true,
+    "allowMembersWrite": true,
+    "owner": "Dev",
+    "admins": [],
+    "members": [
+      "Dev",
+      "An1mas1k"
+    ],
+    "messages": [
+      {
+        "id": "mwqwkrmou2zhrc",
+        "from": "HOT",
+        "text": "Вас Dev добавил в чат",
+        "type": "system",
+        "systemEvent": "member_added",
+        "addedBy": "Dev",
+        "addedMembers": [
+          "An1mas1k"
+        ],
+        "read": [
+          "Dev",
+          "An1mas1k"
+        ],
+        "createdAt": "2026-11-21T21:11:22.080Z"
+      },
+      {
+        "id": "mxf0g0rsbcxn4e",
+        "from": "An1mas1k",
+        "text": "аппывикэ",
+        "file": null,
+        "replyTo": null,
+        "read": [],
+        "createdAt": "2026-12-08T18:06:07.336Z"
+      },
+      {
+        "id": "mxf0g3l2atalcr",
+        "from": "An1mas1k",
+        "text": "привет",
+        "file": null,
+        "replyTo": null,
+        "read": [],
+        "createdAt": "2026-12-08T18:06:10.982Z"
+      }
+    ],
+    "pinnedMessageId": null,
+    "createdAt": "2026-11-21T21:11:22.080Z"
+  }
+]
